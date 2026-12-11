@@ -25,3 +25,7 @@ add_theme_support("custom-header", [
     "flex-height" => true
 ]);
 
+//aktivera utvald bild
+add_theme_support("post-thumbnails");
+?>
+
