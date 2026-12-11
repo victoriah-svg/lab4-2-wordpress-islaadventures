@@ -39,7 +39,7 @@
     <div class="page-content">
         <div>
             <section id="welcomeSection">
-                <h1>Welcome to Isla Adventures</h1>
+                <h1></h1>
                 <p>
                     Isla Adventures is a fictional, family-run experience company
                     based on the beautiful island of Fuerteventura. Created with a
