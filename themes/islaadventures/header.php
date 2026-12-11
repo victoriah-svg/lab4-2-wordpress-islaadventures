@@ -35,12 +35,8 @@
         <span class="menu-label">Menu</span>
 
         <nav id="mainnav" class="main-nav">
-            <ul>
-                <li><a href="index.html" class="active">Home</a></li>
-                <li><a href="news.html">News</a></li>
-                <li><a href="products.html">Experiences</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="ai.html">AI</a></li>
-            </ul>
+            <!-- Här skrivs main-menu ut (heter "Main menu" i admin), 
+                 location placering för mainmenu från functions.php -->
+            <?php wp_nav_menu(["theme_locations" => "main-menu"]); ?>
         </nav>
     </header>

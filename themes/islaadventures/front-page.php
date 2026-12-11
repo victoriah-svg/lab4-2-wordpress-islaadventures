@@ -40,6 +40,7 @@
         <div>
             <section id="welcomeSection">
                 <?php
+                //om det finns poster - loopa igenom och skriv ut titel och content
                 if (have_posts()) {
                     while (have_posts()) {
                         the_post();

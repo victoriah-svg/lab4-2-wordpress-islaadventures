@@ -131,7 +131,8 @@ footer a {
     color: #E7B77F;
 }
 
-.main-nav a.active {
+.main-nav a.active,
+.main-nav .current_page_item a{
     background-color: #D9ECE7;
     color: #263F3B;
     padding: 10px;
