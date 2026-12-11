@@ -27,4 +27,5 @@ desktop.ini
 # Ignore default WordPress plugins
 /plugins/hello.php
 /plugins/akismet/
+/plugins
 

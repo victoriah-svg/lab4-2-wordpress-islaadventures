@@ -2,6 +2,8 @@
 //Aktivera menyer vid init 
 add_action("init", "register_my_menus");
 
+
+
 //function för att aktivera menyer
 function register_my_menus()
 {
@@ -14,3 +16,12 @@ function register_my_menus()
          
     );
 }
+
+//Aktivera dynamisk header bild
+add_theme_support("custom-header", [
+    "width" => 2400,
+    "height" => 1200,
+    "flex-width" => true,
+    "flex-height" => true
+]);
+

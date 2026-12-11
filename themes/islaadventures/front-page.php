@@ -11,7 +11,7 @@
               rgba(20, 45, 43, 0.55),
               rgba(20, 45, 43, 0.05)
             ),
-            url('images/hero-image.jpg'); 
+            url('<?php header_image(); ?>'); 
         ">
         <div class="hero-content">
             <span class="hero-label">DISCOVER FUERTEVENTURA</span>
