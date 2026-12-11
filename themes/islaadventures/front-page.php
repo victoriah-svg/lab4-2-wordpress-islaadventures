@@ -1,47 +1,4 @@
-<!doctype html>
-<html lang="en">
-
-<head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!--Hämtar titeln-->
-    <title>Home</title>
-    <link rel="icon" type="image/png" href="/images/favicon.png">
-    <link rel="stylesheet" href="CSS/styles.css" />
-    <script
-        src="https://kit.fontawesome.com/b5ebcdff90.js"
-        crossorigin="anonymous"></script>
-    <script src="js/hamburger.js" defer></script>
-</head>
-
-<body>
-    <header class="site-header">
-        <a href="index.html"><img
-                src="/images/logo.svg"
-                class="logo"
-                alt="Isla Adventures logotype" /></a>
-        <button
-            class="menu-toggle"
-            aria-label="Open menu"
-            aria-expanded="false"
-            aria-controls="nav-menu">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-
-        <span class="menu-label">Menu</span>
-
-        <nav id="mainnav" class="main-nav">
-            <ul>
-                <li><a href="index.html" class="active">Home</a></li>
-                <li><a href="news.html">News</a></li>
-                <li><a href="products.html">Experiences</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="ai.html">AI</a></li>
-            </ul>
-        </nav>
-    </header>
+<?php get_header(); //hämtar in header?>
     <main>
         <!--Herobild-->
         <section
