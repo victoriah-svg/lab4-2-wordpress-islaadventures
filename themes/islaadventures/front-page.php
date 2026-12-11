@@ -39,21 +39,18 @@
     <div class="page-content">
         <div>
             <section id="welcomeSection">
-                <h1></h1>
-                <p>
-                    Isla Adventures is a fictional, family-run experience company
-                    based on the beautiful island of Fuerteventura. Created with a
-                    love for the island and a passion for bringing people together, we
-                    imagine and create memorable events and experiences for visitors
-                    and locals alike.
-                </p>
+                <?php
+                if (have_posts()) {
+                    while (have_posts()) {
+                        the_post();
 
-                <p>
-                    From lively local fiestas to unique island adventures, we believe
-                    the best memories are made when people come together. Think of us
-                    as your local family, here to help you discover, celebrate and
-                    enjoy everything Fuerteventura has to offer!
-                </p>
+                ?>
+                        <h1><?php the_title(); ?></h1>
+                        <?php the_content(); ?>
+                <?php
+                    }
+                }
+                ?>
                 <p class="tagline">Come as a guest, leave as a friend.</p>
             </section>
             <!--Widget-->
@@ -120,4 +117,5 @@
         </section>
     </div>
 </main>
-<?php get_footer(); //hämtar in footer?>
+<?php get_footer(); //hämtar in footer
+?>
