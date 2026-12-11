@@ -73,48 +73,38 @@
     <div id="news-puff-wrapper">
         <section id="news-puffs">
             <h2>Latest News</h2>
-            <article>
-                <h3>Fiesta de l'agua</h3>
-                <div class="image-wrapper-newspuff">
-                    <img
-                        src="/images/fiesta.jpg"
-                        alt="crowd in front of stage in Cotillo" />
-                </div>
-                <p>
-                    Fiesta de l’agua in Cotillo was a real success this year! Many
-                    people of all ages visited the festival which is held in the
-                    harbour of the town. For those who are unfamiliar to this event,
-                    during fiesta de l’agua the visitors are having a big water fight.
-                    <a href="fiesta.html" class="read-more">Read more <i class="fa-solid fa-arrow-right"></i></a>
-                </p>
-            </article>
-            <article>
-                <h3>The cat Maya</h3>
-                <div class="image-wrapper-newspuff">
-                    <img src="/images/katt-maya.jpg" alt="black and white kitten" />
-                </div>
-                <p>
-                    The stray cat Maya comes by the office every morning to get some
-                    snacks and cuddles. She loves our customers since she is a very
-                    sociable cat. She is the star of the neighborhood and visits all
-                    the stores during her day.
-                    <a href="catMaya.html" class="read-more">Read more <i class="fa-solid fa-arrow-right"></i></a>
-                </p>
-            </article>
-            <article>
-                <h3>A new windsurfing club</h3>
-                <div class="image-wrapper-newspuff">
-                    <img
-                        src="/images/windsurf.jpg"
-                        alt="two men windsurfing in the ocean" />
-                </div>
-                <p>
-                    The island has gotten a new windsurfing club close to Costa Calma.
-                    It is held by the young and motivated Paula who has been
-                    passionated about windsurfing since an early age.
-                    <a href="windsurf.html" class="read-more">Read more <i class="fa-solid fa-arrow-right"></i></a>
-                </p>
-            </article>
+            <?php
+            // custom query som skriver ut de 3 senaste posterna i news
+            query_posts("category_name=news&posts_per_page=3");
+
+            //loopar igenom alla poster  i kategorin om finns
+            if (have_posts()) {
+                while (have_posts()) {
+                    the_post();
+
+
+            ?>
+
+                    <article>
+                        <h3><?php the_title(); ?></h3>
+                        <div class="image-wrapper-newspuff">
+                            <?php
+                            //om thumbnail finns för post - skriv ut i mediumstorlek
+                            if (has_post_thumbnail()) {
+                                the_post_thumbnail("medium");
+                            }
+                            ?>
+                        </div>
+
+                        <?php the_excerpt(); ?>
+                        <a href="<?php the_permalink(); ?>" class="read-more">Read more <i class="fa-solid fa-arrow-right"></i></a>
+
+                    </article>
+            <?php
+                }
+            }
+            ?>
+            
         </section>
     </div>
 </main>
