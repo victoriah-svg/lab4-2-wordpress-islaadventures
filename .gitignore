@@ -1,0 +1,30 @@
+
+# WordPress cache
+/cache/
+/upgrade/
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE settings
+.idea/
+.vscode/
+
+# Ignore WordPress default themes
+/themes/twentytwentythree/
+/themes/twentytwentyfour/
+/themes/twentytwentyfive/
+/themes/twentytwentysix/
+/themes/ipsum/
+
+# Ignore default WordPress plugins
+/plugins/hello.php
+/plugins/akismet/
+
