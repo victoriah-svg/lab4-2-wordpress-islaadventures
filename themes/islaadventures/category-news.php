@@ -18,7 +18,8 @@
                              <?php
                                 //om thumbnail finns för post - skriv ut i mediumstorlek
                                 if (has_post_thumbnail()) {
-                                    the_post_thumbnail("medium");
+                                    //skriver ut egen storlek som lagts till i functions.php och lägger till klass på bilderna
+                                    the_post_thumbnail('square-news--medium', array('class'=> 'newsimg'));
                                 }
                                 ?>
                          </div>

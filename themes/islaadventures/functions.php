@@ -27,5 +27,7 @@ add_theme_support("custom-header", [
 
 //aktivera utvald bild
 add_theme_support("post-thumbnails");
+//lägger till egen bild-storlek
+add_image_size("square-news--medium", 220, 220, array('center', 'center', true));
 ?>
 
