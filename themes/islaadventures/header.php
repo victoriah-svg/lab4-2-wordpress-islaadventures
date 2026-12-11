@@ -6,19 +6,20 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <!--Hämtar titeln-->
     <title>Home</title>
-    <!--Hämtar in sökvägarna till js, bilder samt css med metoden get_template_directory_uri-->   
+    <!--Hämtar in sökvägarna till js, bilder samt css med metoden get_template_directory_uri-->
     <link rel="icon" type="image/png" href="<?php echo get_template_directory_uri() ?>/images/favicon.png">
     <link rel="stylesheet" href="<?php echo get_template_directory_uri() ?>/CSS/styles.css" />
     <script
         src="https://kit.fontawesome.com/b5ebcdff90.js"
-        crossorigin="anonymous"></script> 
+        crossorigin="anonymous"></script>
     <script src="<?php echo get_template_directory_uri() ?>/js/hamburger.js" defer></script>
     <?php wp_head(); ?>
 </head>
 
 <body>
     <header class="site-header">
-        <a href="index.html"><img
+        <!--Länk till home sidan-->
+        <a href="<?php echo home_url(); ?>"><img
                 src="<?= get_template_directory_uri(); ?>/images/logo.svg"
                 class="logo"
                 alt="Isla Adventures logotype" /></a>
