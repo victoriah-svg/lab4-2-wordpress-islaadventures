@@ -14,6 +14,10 @@
                 Fuerteventura
                 <a href="mailto:isla@adventures.com"> isla@adventures.com </a>
             </p>
+            <!--Länk till Privacy Policy-->
+            <a href="<?php echo esc_url(get_permalink(get_page_by_path('privacy-policy'))); ?>" class="privacy-policy-link">
+                Privacy Policy
+            </a>
         </div>
     </div>
 </footer>
