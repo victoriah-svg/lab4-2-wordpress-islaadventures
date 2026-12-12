@@ -13,7 +13,7 @@ function register_my_menus()
         )
         /* i arrayen - anger vilka menyer som ska va tillgängliga från wordpress gränssnittet. 
             Arrayen innehåller namn som används i koden och sen namn i wordpress admin */
-         
+
     );
 }
 
@@ -29,5 +29,21 @@ add_theme_support("custom-header", [
 add_theme_support("post-thumbnails");
 //lägger till egen bild-storlek
 add_image_size("square-news--medium", 220, 220, array('center', 'center', true));
-?>
 
+
+/* Aktivera widget area */
+add_action('widgets_init', 'islaadventures_widget_init'); //anropar funktion under
+
+function islaadventures_widget_init()
+{
+    register_sidebar(array(
+        'name' => 'Puff på startsidan', //namn som syns i admin,
+        'id'                => 'start-puff', //slug
+        'before_widget'     => '<div>', //element före innehåll
+        'after_widget'      => '</div>',
+        'before_title'      => '<h2>', //element före titel
+        'after_title'       => '</h2>'
+    ));
+}
+
+?>

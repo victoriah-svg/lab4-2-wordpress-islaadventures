@@ -55,18 +55,13 @@
                 <p class="tagline">Come as a guest, leave as a friend.</p>
             </section>
             <!--Widget-->
-            <section id="start-widget" class="widget">
-                <h2>Open house with live music</h2>
-                <p>
-                    On wednesday evening the 16 of december we're welcoming you to
-                    visit our office and get to know us! If you live on the island or
-                    if you are here on vacation you are more than welcome to join us
-                    for an evening with drinks, snacks and live music. Tell a friend
-                    to tell a friend and see you there!
-                    <br>
-                    The event starts at 8pm
-                </p>
-            </section>
+            <?php
+            //om widget finns - skriv ut med den med namn start-puff 
+            if (is_active_sidebar('start-puff')) : ?>
+                <section id="start-widget" class="widget">
+                    <?php dynamic_sidebar('start-puff'); ?>
+                </section>
+            <?php endif; //slut på if-sats?>
         </div>
     </div>
     <!--Nyhetspuffar-->
@@ -104,7 +99,7 @@
                 }
             }
             ?>
-            
+
         </section>
     </div>
 </main>
