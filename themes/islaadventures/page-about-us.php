@@ -49,7 +49,7 @@
             </a>
           </p>
           <!--skriver ut custom field för phone-->
-          <p><strong>Phone: </strong><?php echo get_post_meta(get_the_ID(), "staff_2_phone", true); ?></p>
+          <p><strong>Phone: </strong><?php echo get_post_meta(get_the_ID(), "staff_1_phone", true); ?></p>
         </div>
         <div class="staff-div">
           <!--Hämtar url som lagts till i custom field för staff_1_image för bild-->
