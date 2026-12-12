@@ -36,28 +36,36 @@
       <h2>Our staff</h2>
       <div id="staff-div">
         <div class="staff-div">
+          <!--Hämtar url som lagts till i custom field för staff_1_image för bild-->
           <img
-            src="/images/Victoria.jpg"
-            alt="Victoria in front of a rocks and the sea" />
-          <h3>Victoria</h3>
+            src="<?php echo esc_url(get_post_meta(get_the_ID(), "staff_1_image", true)); ?>"
+            alt="Victoria in front of a rocks and the sea">
+          <!--Skriver ut cusomtfield staff_1_name utifrån id för inlägget-->
+          <h3><?php echo get_post_meta(get_the_ID(), "staff_1_name", true); ?></h3>
           <p>
             <strong>Email: </strong><a href="mailto:vihe2504@student.miun.se">
-              victoria.islaadventure@mail.com
+              <!--skriver ut custom field för email-->
+              <?php echo get_post_meta(get_the_ID(), "staff_1_email", true); ?>
             </a>
           </p>
-          <p><strong>Phone: </strong>07076656767</p>
+          <!--skriver ut custom field för phone-->
+          <p><strong>Phone: </strong><?php echo get_post_meta(get_the_ID(), "staff_2_phone", true); ?></p>
         </div>
         <div class="staff-div">
+          <!--Hämtar url som lagts till i custom field för staff_1_image för bild-->
           <img
-            src="/images/Babacar.jpg"
-            alt="Babacar in front of a rocky background" />
-          <h3>Babacar</h3>
+            src="<?php echo esc_url(get_post_meta(get_the_ID(), "staff_2_image", true)); ?>"
+            alt="Babacar in front of a rocky background">
+          <!--Hämtar cusomtfield staff_2_name utifrån id för inlägget-->
+          <h3><?php echo get_post_meta(get_the_ID(), "staff_2_name", true); ?></h3>
           <p>
             <strong>Email: </strong><a href="mailto:vihe2504@student.miun.se">
-              babacar.islaadventure@mail.com
+              <!--skriver ut custom field för email-->
+              <?php echo get_post_meta(get_the_ID(), "staff_2_email", true); ?>
             </a>
           </p>
-          <p><strong>Phone: </strong>07071231233</p>
+          <!--skriver ut custom field för phone-->
+          <p><strong>Phone: </strong> <?php echo get_post_meta(get_the_ID(), "staff_2_phone", true); ?></p>
         </div>
       </div>
     </section>
