@@ -76,76 +76,17 @@
         <span class="contact-label">GET IN TOUCH</span>
         <h2>We'd love to hear from you!</h2>
         <p>
-          Have a question or want to know more about Isla Adventures? Send
-          us a message and we'll get back to you as soon as possible. Since
-          this is a website for a fictional company no real information is
-          gathered.
+          Have a question or want to know more about us? Send
+          us a message and we'll get back to you as soon as possible.
         </p>
       </div>
 
       <div class="contact-card">
         <h2>Contact us</h2>
 
-        <form class="contact-form" action="#" method="post">
-          <div class="form-row">
-            <div class="form-group">
-              <label for="firstname">First name *</label>
-              <input
-                type="text"
-                id="firstname"
-                name="firstname"
-                placeholder="Your first name"
-                required />
-            </div>
-
-            <div class="form-group">
-              <label for="lastname">Last name *</label>
-              <input
-                type="text"
-                id="lastname"
-                name="lastname"
-                placeholder="Your last name"
-                required />
-            </div>
-          </div>
-
-          <div class="form-group">
-            <label for="email">Email address *</label>
-            <input
-              type="email"
-              id="email"
-              name="email"
-              placeholder="your@email.com"
-              required />
-          </div>
-
-          <div class="form-group">
-            <label for="subject">Subject *</label>
-            <input
-              type="text"
-              id="subject"
-              name="subject"
-              placeholder="What is your message about?"
-              required />
-          </div>
-
-          <div class="form-group">
-            <label for="message">Your message *</label>
-            <textarea
-              id="message"
-              name="message"
-              rows="6"
-              placeholder="Write your message here..."
-              required></textarea>
-          </div>
-
-          <button type="submit" class="page-button">
-            Send message
-            <i class="fa-solid fa-arrow-right"></i>
-          </button>
-
-          <p class="form-note">* Required fields</p>
-        </form>
+      <?php 
+      echo do_shortcode('[contact-form-7 id="60be884" title="Contact form 1"]');
+      ?>
       </div>
     </section>
 
