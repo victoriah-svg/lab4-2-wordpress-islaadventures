@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!--Hämtar titeln-->
-    <title>Home</title>
+    <!--Hämtar titeln och skriver ut-->
+    <title><?php echo wp_get_document_title(); ?></title>
     <!--Hämtar in sökvägarna till js, bilder samt css med metoden get_template_directory_uri-->
     <link rel="icon" type="image/png" href="<?php echo get_template_directory_uri() ?>/images/favicon.png">
     <link rel="stylesheet" href="<?php echo get_template_directory_uri() ?>/CSS/styles.css" />
