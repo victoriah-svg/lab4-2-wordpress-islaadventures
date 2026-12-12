@@ -24,8 +24,10 @@
                     </div>
                     <?php 
                     the_content(); 
+                    //hämtar in länken till kategorin news 
                     $link = get_category_by_slug("news"); 
                     ?>
+                    <!--Skickar med id för kategorilänken för att länka tillbaka till kategori news-->
                     <a href="<?php echo get_category_link($link->term_id); ?>" class="read-more">
                         <i class="fa-solid fa-arrow-left"></i> Back to all news
                     </a>
