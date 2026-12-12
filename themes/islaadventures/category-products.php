@@ -4,11 +4,12 @@
      <div class="page-content">
          <section id="experiences-section">
              <h1>Our Experiences</h1>
-             <p>
-                 <!--skriver ut description för kategorin products-->
-                 <?php echo category_description() ?>
 
-             </p>
+
+             <!--skriver ut description för kategorin products-->
+             <?php echo category_description() ?>
+
+
 
              <div class="experience-list">
 
