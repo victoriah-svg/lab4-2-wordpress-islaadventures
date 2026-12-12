@@ -97,7 +97,8 @@
       </div>
     </section>
 
-    <a href="products.html" class="page-button">
+    <!--Länk till products/experiences sidan-->
+    <a href="<?php echo esc_url(get_category_link(get_cat_ID('Products'))); ?>" class="page-button">
       See the experiences we offer <i class="fa-solid fa-arrow-right"></i>
     </a>
   </div>

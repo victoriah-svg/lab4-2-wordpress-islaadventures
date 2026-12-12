@@ -24,7 +24,7 @@
             <p>
                 Discover unforgettable experiences on the island of Fuerteventura.
             </p>
-
+            <!--Länk till products/experiences sidan-->
             <a href="<?php echo esc_url(get_category_link(get_cat_ID('Products'))); ?>" class="hero-button">
                 Explore experiences <span>→</span>
             </a>
@@ -61,7 +61,8 @@
                 <section id="start-widget" class="widget">
                     <?php dynamic_sidebar('start-puff'); ?>
                 </section>
-            <?php endif; //slut på if-sats?>
+            <?php endif; //slut på if-sats
+            ?>
         </div>
     </div>
     <!--Nyhetspuffar-->
