@@ -1,0 +1,1059 @@
+
+/**
+ * #.# Basic styles 
+ *
+ * Body and text etc
+ */
+ 
+html,
+body {
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    display: grid;
+    min-height: 100vh;
+    grid-template-rows: auto 1fr auto;
+    background-color: #F6EBDD;
+    font-family: Arial, sans-serif;
+
+}
+
+p {
+    line-height: 1.7em;
+    max-width: 70ch;
+}
+
+li {
+    line-height: 1.8em;
+    max-width: 65ch;
+}
+
+h1,
+h2,
+h3 {
+    max-width: 70ch;
+}
+
+header {
+    grid-row: 1;
+}
+
+main {
+    grid-row: 2;
+    width: 100%;
+}
+
+footer {
+    grid-row: 3;
+    background-color: #077570;
+    color: #D9ECE7;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+footer a {
+    color: #D9ECE7;
+}
+
+.page-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/**
+ * #.# Header 
+ *
+ * menu and logo
+ */
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 7%;
+    background: #98472D;
+    position: relative;
+    z-index: 100;
+}
+
+/* LOGOTYP */
+
+.logo {
+    display: block;
+    width: 150px;
+    height: 150px;
+    object-fit: contain;
+}
+
+/* HAMBURGER */
+
+.menu-toggle {
+    display: none;
+    background: #98472D;
+    border: none;
+    border-radius: 8px;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 24px;
+    height: 3px;
+    background: #FFFAF3;
+    margin: 5px 0;
+    border-radius: 3px;
+}
+
+/* MENU LABEL */
+
+.menu-label {
+    display: none;
+    color: #FFFAF3;
+    font-weight: bold;
+}
+
+/* DESKTOP NAVIGATION */
+
+.main-nav ul {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #FFFAF3;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.main-nav a:hover {
+    color: #E7B77F;
+}
+
+.main-nav a.active,
+.main-nav .current_page_item a,
+.main-nav li.current-menu-item>a {
+    background-color: #D9ECE7;
+    color: #263F3B;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+
+/**
+ * #.# Hero-section 
+ *
+ * where hero img and text lies
+ */
+
+.hero {
+    display: flex;
+    position: relative;
+    min-height: 680px;
+    height: 85vh;
+    max-height: 900px;
+
+    background-size: cover;
+    background-position: center 55%;
+    background-repeat: no-repeat;
+
+
+    align-items: center;
+    overflow: hidden;
+    color: #fff;
+    font-family: Arial, sans-serif;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 700px;
+    padding: 60px 9%;
+}
+
+.hero-label {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 25px;
+    color: #f3c18d;
+
+}
+
+.hero h1 {
+    font-size: clamp(48px, 7vw, 88px);
+    line-height: 0.98;
+    letter-spacing: -3px;
+    margin: 0 0 25px;
+    font-weight: 800;
+}
+
+.hero p {
+    font-size: clamp(16px, 2vw, 20px);
+    line-height: 1.6;
+    max-width: 440px;
+    margin-bottom: 35px;
+}
+
+.hero-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    background: #c66f4c;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 17px 28px;
+    border-radius: 50px;
+    transition: background 0.25s;
+}
+
+.hero-button:hover {
+    background: #077570;
+}
+
+.hero-bottom {
+    display: flex;
+    position: absolute;
+    bottom: 30px;
+    left: 9%;
+    right: 9%;
+    justify-content: space-between;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    z-index: 2;
+}
+
+
+/**
+ * #.# Page containers
+ *
+ * style for page containers and their content
+ */
+
+.page-content {
+    /* background-color: #F6EBDD; */
+    color: #263F3B;
+    padding: 60px 9%;
+    font-family: Arial, sans-serif;
+}
+
+/* HUVUDRUBRIK */
+.page-content h1 {
+    font-size: clamp(36px, 5vw, 58px);
+    color: #263F3B;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+/* UNDERRUBRIKER */
+.page-content h2,
+.content-card h1 {
+    color: #98472D;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+/* BRÖDTEXT */
+.page-content p {
+    color: #263F3B;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* INNEHÅLLSKORT */
+.page-content .content-card {
+    display: flow-root;
+    background-color: #FFFAF3;
+    max-width: 900px;
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.2s ease-in-out;
+
+}
+
+.widget {
+    display: flow-root;
+    background-color: #077570;
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.2s ease-in-out;
+    width: fit-content;
+
+
+}
+
+.widget p,
+.widget h2 {
+    color: #D9ECE7;
+}
+
+
+
+.widget:hover {
+    box-shadow: none;
+}
+
+.page-content .content-card:hover {
+    box-shadow: none;
+}
+
+/* ALTERNATIV SANDFÄRGAD SEKTION */
+.page-content .sand {
+    background-color: #E7B77F;
+}
+
+.page-content .sand h1,
+.page-content .sand h2,
+.page-content .sand h3 {
+    color: #263F3B;
+}
+
+/* KNAPPAR */
+.page-content .page-button {
+    display: inline-block;
+    background-color: #98472D;
+    color: #FFFFFF;
+    text-decoration: none;
+    padding: 15px 26px;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: 0.3s;
+    border: none;
+
+    box-shadow:
+        0 5px 14px rgba(120, 65, 42, 0.22),
+        0 2px 4px rgba(38, 63, 59, 0.10);
+}
+
+.page-button a {
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+.page-content .page-button:hover {
+    background-color: #087F7A;
+    color: #FFFFFF;
+}
+
+
+/* TVÅSPALTSLAYOUT MED SIDOSPALT */
+
+.page-content-sidebar {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+/* HUVUDINNEHÅLL */
+.main-content {
+    min-width: 0;
+}
+
+/* SIDOSPALT MED NYHETER */
+.news-sidebar {
+    min-width: 0;
+}
+
+.news-sidebar .content-card {
+    max-width: 100%;
+}
+
+
+
+/**
+ * #.# Footer 
+ *
+ * Footer
+ */
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: start;
+    padding: 20px 0;
+}
+
+/* Site brand – vänster */
+.site-brand {
+    grid-column: 1;
+    justify-self: start;
+    font-size: 1.8rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-decoration: none;
+}
+
+/* Footer widget – mitten */
+.footer-widget {
+    grid-column: 2;
+    justify-self: center;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: max-content;
+}
+
+.footer-bold {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.footer-widget p {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin: 0;
+    line-height: 1.7;
+}
+
+.footer-widget a {
+    text-decoration: none;
+    transition: opacity 0.3s ease;
+}
+
+.footer-widget a:hover {
+    opacity: 0.7;
+}
+
+.footer-widget a.privacy-policy-link {
+    text-decoration: underline;
+}
+
+
+/**
+ * #.# Home 
+ *
+ * Page home
+ */
+
+
+/*-----Välkomsttext-----*/
+
+
+
+.tagline {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #98472D;
+    font-style: italic;
+}
+
+/*-----Nyhetspuffar-----*/
+
+#news-puff-wrapper {
+    display: flex;
+    background-color: #F1E6D8;
+    border-top: 1px solid #D8C6AE;
+    border-bottom: 1px solid #D8C6AE;
+    width: 100%;
+    justify-content: center;
+}
+
+#news-puffs {
+    display: grid;
+    width: 90%;
+    max-width: 1200px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 20px 10px;
+}
+
+#news-puffs h2 {
+    grid-column: 1 / -1;
+    justify-self: center;
+    font-size: 2em;
+    color: #98472D;
+    text-transform: uppercase;
+
+}
+
+#news-puffs h3 {
+    font-size: 1.5em;
+    color: #98472D;
+
+}
+
+#news-puffs article {
+    background-color: #FFFAF3;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.3s ease;
+}
+
+#news-puffs article:hover {
+    box-shadow: none;
+}
+
+
+#news-puffs .image-wrapper-newspuff {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+#news-puffs img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease-in-out;
+    border-radius: 10px;
+}
+
+#news-puffs img:hover {
+    transform: scale(1.15);
+}
+
+
+
+
+
+/**
+ * #.# News 
+ *
+ * Page News
+ */
+.image-wrapper {
+    overflow: hidden;
+    float: left;
+    width: 200px;
+    margin: 0 20px 15px 0;
+    border-radius: 10px;
+
+}
+
+.newsimg {
+    width: 100%;
+    transition: transform 0.5s ease-in-out;
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.newsimg:hover {
+    transform: scale(1.15);
+}
+
+.read-more {
+    display: inline-block;
+    font-weight: bold;
+    text-decoration: underline;
+    cursor: pointer;
+    color: #98472D;
+}
+
+.read-more:hover {
+    opacity: 0.7;
+}
+
+/**
+ * #.# About us 
+ *
+ * Page About us
+ */
+.page-content .content-card.about-card {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 25px;
+    overflow: hidden;
+}
+
+.about-text {
+    grid-area: 1/1/2/2;
+}
+
+.image-wrapper2 {
+    border-radius: 10px;
+    grid-area: 1/2/2/3;
+    overflow: hidden;
+    width: fit-content;
+    height: fit-content;
+    padding: 0;
+    margin: 0;
+}
+
+.about-card img {
+    width: 100%;
+    max-width: 300px;
+    object-fit: cover;
+    transition: transform 0.5s ease-in-out;
+    border-radius: 10px;
+
+}
+
+.about-card img:hover {
+    transform: scale(1.15);
+}
+
+/*---PERSONAL---*/
+
+#staff-section {
+    margin-top: 40px;
+}
+
+#staff-div {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    width: 100%;
+    max-width: 900px;
+    margin: 30px 0;
+
+}
+
+.staff-div {
+    background-color: #FFFAF3;
+    border-radius: 18px;
+    padding: 20px;
+    text-align: left;
+    box-sizing: border-box;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.2s ease-in-out;
+}
+
+.staff-div:hover {
+    box-shadow: none;
+}
+
+.staff-div img {
+    display: block;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #E7B77F;
+    margin-bottom: 15px;
+}
+
+.staff-div h3 {
+    color: #98472D;
+    font-size: 22px;
+    margin: 10px 0;
+}
+
+.staff-div p {
+    color: #263F3B;
+    margin: 0;
+    line-height: 1.7;
+}
+
+.staff-div a {
+    color: #263F3B;
+}
+
+
+/**
+ * #.# Contact 
+ *
+ * Contact-section on About page
+ */
+
+#contact-section {
+    margin-top: 60px;
+    max-width: 900px;
+}
+
+/* INTRO */
+
+.contact-intro {
+    margin-bottom: 30px;
+}
+
+.contact-label {
+    display: inline-block;
+    color: #98472D;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.contact-intro h2 {
+    color: #263F3B;
+    font-size: 32px;
+    margin: 0 0 15px;
+}
+
+.contact-intro p {
+    max-width: 600px;
+}
+
+/* FORM CARD */
+
+.contact-card {
+    background-color: #FFFAF3;
+    border-radius: 18px;
+    padding: 35px;
+    margin-bottom: 35px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.2s ease-in-out;
+}
+
+.contact-card:hover {
+    box-shadow: none;
+}
+
+.contact-card h2 {
+    color: #98472D;
+    font-size: 26px;
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+/* FORM LAYOUT */
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-group label {
+    color: #263F3B;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* INPUT FIELDS */
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 15px;
+    border: 1px solid #D8C6AE;
+    border-radius: 10px;
+    background-color: #F6EBDD;
+    color: #263F3B;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #968B7D;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #077570;
+    box-shadow: 0 0 0 3px rgba(7, 117, 112, 0.12);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+/* SUBMIT BUTTON */
+
+.contact-form .page-button {
+    cursor: pointer;
+    align-self: flex-start;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    background-color: #077570;
+}
+
+.contact-form .page-button:hover {
+    background-color: #c66f4c;
+}
+
+.contact-form .page-button i {
+    margin-left: 10px;
+}
+
+/* SMALL TEXT */
+
+.form-note {
+    font-size: 12px !important;
+    color: #887F73 !important;
+    margin: -10px 0 0;
+}
+
+/**
+ * #.# Experiences 
+ *
+ * Page Experiences
+ */
+
+#experiences-section {
+    margin-top: 40px;
+}
+
+.experience-list {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 900px;
+    margin-top: 30px;
+}
+
+.experience-card {
+    background-color: #FFFAF3;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    transition: box-shadow 0.2s ease-in-out;
+}
+
+.experience-card:hover {
+    box-shadow: none;
+}
+
+.experience-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    border-bottom: 2px solid #E7B77F;
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+}
+
+.experience-heading h2 {
+    color: #98472D;
+    font-size: 24px;
+    margin: 0;
+}
+
+.experience-price {
+    color: #98472D;
+    font-size: 24px;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.experience-card p {
+    color: #263F3B;
+    margin: 0;
+    line-height: 1.8;
+}
+
+
+
+/**
+ * #.# Tablet
+ *
+ * Styles for screens up to 900px.
+ */
+
+@media (max-width: 900px) {
+
+    .site-header {
+        padding: 18px 6%;
+        justify-content: flex-start;
+        gap: 10px;
+    }
+
+    .logo {
+        width: 100px;
+        height: 100px;
+    }
+
+    .site-header>a {
+        margin-right: auto;
+    }
+
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .menu-label {
+        display: inline;
+    }
+
+    .main-nav {
+        display: none;
+        position: absolute;
+        background: #FFFAF3;
+        top: 100%;
+        left: 6%;
+        right: 6%;
+        padding: 20px;
+        border-radius: 12px;
+    }
+
+    .main-nav.open {
+        display: block;
+    }
+
+    .main-nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+    }
+
+    .main-nav a {
+        color: #263F3B;
+        font-size: 15px;
+    }
+
+    .main-nav a:hover,
+    .main-nav a.active {
+        color: #98472D;
+        background-color: #F1E6D8;
+    }
+
+    /*--Design med sidobar--*/
+    .page-content-sidebar {
+        grid-template-columns: 1fr;
+    }
+
+    /*---Nyhetspuffar startsidan---*/
+    #news-puffs {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #news-puffs h3 {
+        font-size: 1.3em;
+    }
+
+    /*----Aboutsidan----*/
+    .page-content .content-card.about-card {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr auto;
+    }
+
+    .about-text {
+        grid-area: 1/1/2/2;
+    }
+
+    .image-wrapper2 {
+
+        grid-area: 2/1/3/2;
+
+
+    }
+}
+
+
+/**
+ * #.# Mobile
+ *
+ * Styles for screens up to 600px.
+ */
+
+@media (max-width: 600px) {
+
+    .page-content {
+        padding: 35px 7%;
+    }
+
+    .hero {
+        background-position: 58% center;
+        min-height: 620px;
+        height: 80vh;
+
+    }
+
+    .hero-content {
+        padding: 40px 7%;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .hero-bottom {
+        left: 7%;
+        right: 7%;
+        font-size: 9px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-widget {
+        grid-column: 1;
+        justify-self: start;
+    }
+
+    /*---Nyhetspuffar startsidan---*/
+    #news-puffs {
+        grid-template-columns: 1fr;
+    }
+
+    /*----Aboutsidan-----*/
+    #staff-div {
+        grid-template-columns: 1fr;
+        max-width: 100%;
+    }
+
+
+    #contact-section {
+        margin-top: 40px;
+    }
+
+    .contact-intro h2 {
+        font-size: 26px;
+    }
+
+    .contact-card {
+        padding: 22px;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .contact-form .page-button {
+        width: 100%;
+    }
+
+    /*---Experience sidan---*/
+    .experience-card {
+        padding: 20px;
+    }
+
+    .experience-heading h2 {
+        font-size: 20px;
+    }
+
+    .experience-price {
+        font-size: 21px;
+    }
+
+
+}
