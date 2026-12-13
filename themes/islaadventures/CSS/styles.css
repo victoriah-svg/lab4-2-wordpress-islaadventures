@@ -1,3 +1,10 @@
+
+/**
+ * #.# Basic styles 
+ *
+ * Body and text etc
+ */
+ 
 html,
 body {
     min-height: 100%;
@@ -5,20 +12,20 @@ body {
 }
 
 body {
-    min-height: 100vh;
     display: grid;
+    min-height: 100vh;
     grid-template-rows: auto 1fr auto;
     background-color: #F6EBDD;
     font-family: Arial, sans-serif;
 
 }
 
-p{
+p {
     line-height: 1.7em;
     max-width: 70ch;
 }
 
-li{
+li {
     line-height: 1.8em;
     max-width: 65ch;
 }
@@ -40,10 +47,10 @@ main {
 
 footer {
     grid-row: 3;
-    padding: 20px;
     background-color: #077570;
     color: #D9ECE7;
     font-family: Arial, sans-serif;
+    padding: 20px;
 }
 
 footer a {
@@ -55,9 +62,11 @@ footer a {
     margin: 0 auto;
 }
 
-/*====================================
-  HEADER OCH LOGOTYP
-====================================*/
+/**
+ * #.# Header 
+ *
+ * menu and logo
+ */
 
 .site-header {
     display: flex;
@@ -133,7 +142,7 @@ footer a {
 
 .main-nav a.active,
 .main-nav .current_page_item a,
-.main-nav li.current-menu-item > a{
+.main-nav li.current-menu-item>a {
     background-color: #D9ECE7;
     color: #263F3B;
     padding: 10px;
@@ -141,11 +150,14 @@ footer a {
 }
 
 
-/*====================================
-  HERO-SEKTION
-====================================*/
+/**
+ * #.# Hero-section 
+ *
+ * where hero img and text lies
+ */
 
 .hero {
+    display: flex;
     position: relative;
     min-height: 680px;
     height: 85vh;
@@ -155,7 +167,7 @@ footer a {
     background-position: center 55%;
     background-repeat: no-repeat;
 
-    display: flex;
+
     align-items: center;
     overflow: hidden;
     color: #fff;
@@ -201,10 +213,10 @@ footer a {
     background: #c66f4c;
     color: #fff;
     text-decoration: none;
-    padding: 17px 28px;
-    border-radius: 50px;
     font-size: 14px;
     font-weight: 700;
+    padding: 17px 28px;
+    border-radius: 50px;
     transition: background 0.25s;
 }
 
@@ -213,11 +225,11 @@ footer a {
 }
 
 .hero-bottom {
+    display: flex;
     position: absolute;
     bottom: 30px;
     left: 9%;
     right: 9%;
-    display: flex;
     justify-content: space-between;
     font-size: 11px;
     letter-spacing: 3px;
@@ -226,9 +238,11 @@ footer a {
 }
 
 
-/*====================================
-  UNDERSIDOR - ENDAST INNEHÅLL
-====================================*/
+/**
+ * #.# Page containers
+ *
+ * style for page containers and their content
+ */
 
 .page-content {
     /* background-color: #F6EBDD; */
@@ -262,23 +276,23 @@ footer a {
 
 /* INNEHÅLLSKORT */
 .page-content .content-card {
+    display: flow-root;
     background-color: #FFFAF3;
+    max-width: 900px;
     border-radius: 18px;
     padding: 25px;
     margin-bottom: 25px;
-    display: flow-root;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
     transition: box-shadow 0.2s ease-in-out;
-    max-width: 900px;
 
 }
 
 .widget {
+    display: flow-root;
     background-color: #077570;
     border-radius: 18px;
     padding: 25px;
     margin-bottom: 25px;
-    display: flow-root;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
     transition: box-shadow 0.2s ease-in-out;
     width: fit-content;
@@ -329,7 +343,7 @@ footer a {
         0 2px 4px rgba(38, 63, 59, 0.10);
 }
 
-.page-button a{
+.page-button a {
     text-decoration: none;
     color: #FFFFFF;
 }
@@ -365,9 +379,11 @@ footer a {
 
 
 
-/*====================================
- FOOTER 
-====================================*/
+/**
+ * #.# Footer 
+ *
+ * Footer
+ */
 
 .footer-container {
     display: grid;
@@ -419,14 +435,17 @@ footer a {
     opacity: 0.7;
 }
 
-.footer-widget a.privacy-policy-link{
+.footer-widget a.privacy-policy-link {
     text-decoration: underline;
 }
 
 
-/*====================================
-  STARTSIDAN
-====================================*/
+/**
+ * #.# Home 
+ *
+ * Page home
+ */
+
 
 /*-----Välkomsttext-----*/
 
@@ -442,11 +461,11 @@ footer a {
 /*-----Nyhetspuffar-----*/
 
 #news-puff-wrapper {
+    display: flex;
     background-color: #F1E6D8;
     border-top: 1px solid #D8C6AE;
     border-bottom: 1px solid #D8C6AE;
     width: 100%;
-    display: flex;
     justify-content: center;
 }
 
@@ -511,9 +530,11 @@ footer a {
 
 
 
-/*====================================
-  NYHETSSIDA
-====================================*/
+/**
+ * #.# News 
+ *
+ * Page News
+ */
 .image-wrapper {
     overflow: hidden;
     float: left;
@@ -547,9 +568,11 @@ footer a {
     opacity: 0.7;
 }
 
-/*====================================
-  Aboutsidan
-====================================*/
+/**
+ * #.# About us 
+ *
+ * Page About us
+ */
 .page-content .content-card.about-card {
     display: grid;
     grid-template-columns: 1fr auto;
@@ -562,7 +585,7 @@ footer a {
     grid-area: 1/1/2/2;
 }
 
-.image-wrapper2{
+.image-wrapper2 {
     border-radius: 10px;
     grid-area: 1/2/2/3;
     overflow: hidden;
@@ -578,16 +601,16 @@ footer a {
     object-fit: cover;
     transition: transform 0.5s ease-in-out;
     border-radius: 10px;
-    
+
 }
 
-.about-card img:hover{
+.about-card img:hover {
     transform: scale(1.15);
 }
 
 /*---PERSONAL---*/
 
-#staff-section{
+#staff-section {
     margin-top: 40px;
 }
 
@@ -637,14 +660,16 @@ footer a {
     line-height: 1.7;
 }
 
-.staff-div a{
+.staff-div a {
     color: #263F3B;
 }
 
 
-/*====================================
-  CONTACT SECTION Aboutsidan
-====================================*/
+/**
+ * #.# Contact 
+ *
+ * Contact-section on About page
+ */
 
 #contact-section {
     margin-top: 60px;
@@ -783,9 +808,11 @@ footer a {
     margin: -10px 0 0;
 }
 
-/*====================================
-  EXPERIENCES AND PRICE LIST
-====================================*/
+/**
+ * #.# Experiences 
+ *
+ * Page Experiences
+ */
 
 #experiences-section {
     margin-top: 40px;
@@ -842,9 +869,11 @@ footer a {
 
 
 
-/*====================================
-  TABLET 
-====================================*/
+/**
+ * #.# Tablet
+ *
+ * Styles for screens up to 900px.
+ */
 
 @media (max-width: 900px) {
 
@@ -875,10 +904,10 @@ footer a {
     .main-nav {
         display: none;
         position: absolute;
+        background: #FFFAF3;
         top: 100%;
         left: 6%;
         right: 6%;
-        background: #FFFAF3;
         padding: 20px;
         border-radius: 12px;
     }
@@ -929,17 +958,19 @@ footer a {
     }
 
     .image-wrapper2 {
-        
+
         grid-area: 2/1/3/2;
-        
+
 
     }
 }
 
 
-/*====================================
-  MOBIL 
-====================================*/
+/**
+ * #.# Mobile
+ *
+ * Styles for screens up to 600px.
+ */
 
 @media (max-width: 600px) {
 
@@ -948,9 +979,10 @@ footer a {
     }
 
     .hero {
+        background-position: 58% center;
         min-height: 620px;
         height: 80vh;
-        background-position: 58% center;
+
     }
 
     .hero-content {
